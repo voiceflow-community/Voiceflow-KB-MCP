@@ -117,3 +117,6 @@ You can omit any of the optional environment variables to use the server's defau
 ## About Voiceflow Knowledge Base API
 
 The Voiceflow Knowledge Base API allows you to query documents stored in a Voiceflow Knowledge Base. It can return both raw document chunks and AI-synthesized answers based on the retrieved information. For more details, see the [Voiceflow Developer Documentation](https://docs.voiceflow.com/reference/post_knowledge-base-query-1).
+
+
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=voiceflow-community_Voiceflow-KB-MCP&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=voiceflow-community_Voiceflow-KB-MCP)
